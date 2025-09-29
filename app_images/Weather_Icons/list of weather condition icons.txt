@@ -1,0 +1,5 @@
+partly-cloudy-day
+rain
+clear-day
+cloudy
+partly-cloudy-night

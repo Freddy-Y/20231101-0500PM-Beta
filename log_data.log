@@ -1,0 +1,128 @@
+2023-10-08 12:07:19,215 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:07:19,216 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:07:19,217 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:07:19,221 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:07:19,221 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:07:19,222 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:07:19,224 - INFO - Calculating running index
+2023-10-08 12:07:19,229 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:07:19,229 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:07:19,229 - DEBUG - Training started
+2023-10-08 12:07:19,376 - DEBUG - Training completed. Mean Squared Error: 0.13983543200437504
+2023-10-08 12:07:19,376 - DEBUG - Testing started
+2023-10-08 12:07:19,379 - DEBUG - Testing completed. Final predictions: [9, 9, 10, 10, 10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+2023-10-08 12:07:19,380 - INFO - Calculations complete. Calculated running index: 9
+
+
+2023-10-08 12:07:53,130 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:07:53,131 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:07:53,132 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:07:53,136 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:07:53,137 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:07:53,139 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:07:53,140 - INFO - Calculating running index
+2023-10-08 12:07:53,145 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:07:53,146 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:07:53,146 - DEBUG - Training started
+2023-10-08 12:07:53,290 - DEBUG - Training completed. Mean Squared Error: 0.13983543200437504
+2023-10-08 12:07:53,290 - DEBUG - Testing started
+2023-10-08 12:07:53,293 - DEBUG - Testing completed. Final predictions: [9, 9, 10, 10, 10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+2023-10-08 12:07:53,294 - INFO - Calculations complete. Calculated running index: 9
+
+
+2023-10-08 12:11:18,680 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:11:18,680 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:11:18,683 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:11:18,687 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:11:18,688 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:11:18,690 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:11:18,692 - INFO - Calculating running index
+2023-10-08 12:11:18,695 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:11:18,696 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:11:18,696 - DEBUG - Training started
+2023-10-08 12:11:18,895 - DEBUG - Training completed. Mean Squared Error: 0.13983543200437504
+2023-10-08 12:11:18,895 - DEBUG - Testing started
+2023-10-08 12:11:18,901 - DEBUG - Testing completed. Final predictions: [9, 9, 10, 10, 10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+2023-10-08 12:11:18,901 - INFO - Calculations complete. Calculated running index: 9
+
+
+2023-10-08 12:11:46,604 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:11:46,604 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:11:46,606 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:11:46,610 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:11:46,611 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:11:46,613 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:11:46,616 - INFO - Calculating running index
+2023-10-08 12:11:46,620 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:11:46,620 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:11:46,621 - DEBUG - Training started
+2023-10-08 12:11:46,772 - DEBUG - Training completed. Mean Squared Error: 0.13983543200437504
+2023-10-08 12:11:46,773 - DEBUG - Testing started
+2023-10-08 12:11:46,777 - DEBUG - Testing completed. Final predictions: [9, 9, 10, 10, 10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+2023-10-08 12:11:46,777 - INFO - Calculations complete. Calculated running index: 9
+
+
+2023-10-08 12:15:19,917 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:15:19,918 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:15:19,921 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:15:19,925 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:15:19,926 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:15:19,928 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:15:19,930 - INFO - Calculating running index
+2023-10-08 12:15:19,934 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:15:19,934 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:15:19,934 - DEBUG - Training started
+2023-10-08 12:15:20,086 - DEBUG - Training completed. Mean Squared Error: 0.13983543200437504
+2023-10-08 12:15:20,087 - DEBUG - Testing started
+2023-10-08 12:15:20,091 - DEBUG - Testing completed. Final predictions: [9, 9, 10, 10, 10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+2023-10-08 12:15:20,092 - INFO - Calculations complete. Calculated running index: 9
+
+
+2023-10-08 12:16:15,937 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:16:15,937 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:16:15,940 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:16:15,944 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:16:15,945 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:16:15,947 - INFO - Current weather: partly-cloudy-day
+2023-10-08 12:16:15,948 - INFO - Calculating running index
+2023-10-08 12:16:15,953 - DEBUG - Current date: 2023-10-08. Current time: 12.
+2023-10-08 12:16:15,954 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 12:16:15,954 - DEBUG - Training started
+2023-10-08 12:16:16,120 - DEBUG - Training completed. Mean Squared Error: 0.13983543200437504
+2023-10-08 12:16:16,120 - DEBUG - Testing started
+2023-10-08 12:16:16,125 - DEBUG - Testing completed. Final predictions: [9, 9, 10, 10, 10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+2023-10-08 12:16:16,126 - INFO - Calculations complete. Calculated running index: 9
+
+
+2023-10-08 14:23:21,999 - DEBUG - Current date: 2023-10-08. Current time: 14.
+2023-10-08 14:23:21,999 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 14:23:22,003 - INFO - Current weather: partly-cloudy-day
+2023-10-08 14:23:22,007 - DEBUG - Current date: 2023-10-08. Current time: 14.
+2023-10-08 14:23:22,007 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 14:23:22,009 - INFO - Current weather: partly-cloudy-day
+2023-10-08 14:23:22,019 - INFO - Calculating running index
+2023-10-08 14:23:22,023 - DEBUG - Current date: 2023-10-08. Current time: 14.
+2023-10-08 14:23:22,023 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 14:23:22,023 - DEBUG - Training started
+2023-10-08 14:23:22,194 - DEBUG - Training completed. Mean Squared Error: 0.13983543200437504
+2023-10-08 14:23:22,195 - DEBUG - Testing started
+2023-10-08 14:23:22,198 - DEBUG - Testing completed. Final predictions: [9, 9, 10, 10, 10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+2023-10-08 14:23:22,199 - INFO - Calculations complete. Calculated running index: 9
+
+
+2023-10-08 17:18:55,164 - DEBUG - Current date: 2023-10-08. Current time: 17.
+2023-10-08 17:18:55,165 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 17:18:55,167 - INFO - Current weather: partly-cloudy-day
+2023-10-08 17:18:55,172 - DEBUG - Current date: 2023-10-08. Current time: 17.
+2023-10-08 17:18:55,172 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 17:18:55,174 - INFO - Current weather: partly-cloudy-day
+2023-10-08 17:18:55,176 - INFO - Calculating running index
+2023-10-08 17:18:55,181 - DEBUG - Current date: 2023-10-08. Current time: 17.
+2023-10-08 17:18:55,181 - DEBUG - Data is already up to date. No further action needed.
+2023-10-08 17:18:55,181 - DEBUG - Training started
+2023-10-08 17:18:55,339 - DEBUG - Training completed. Mean Squared Error: 0.13983543200437504
+2023-10-08 17:18:55,339 - DEBUG - Testing started
+2023-10-08 17:18:55,343 - DEBUG - Testing completed. Final predictions: [9, 9, 10, 10, 10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+2023-10-08 17:18:55,343 - INFO - Calculations complete. Calculated running index: 9
+
+
